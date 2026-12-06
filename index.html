@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101426">
+  <meta name="description" content="Your personal AI Russian fluency coach with Uzbek explanations.">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <title>LINGUA AI — Russian Fluency Studio</title>
+</head>
+<body>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#" aria-label="Lingua AI home">
+        <span class="brand-mark">文</span><span><b>LINGUA</b><small>FLUENCY STUDIO</small></span>
+      </a>
+      <div class="side-label">WORKSPACE</div>
+      <nav class="nav">
+        <button class="nav-item active" data-tab="tutor"><span>✳</span> AI Tutor</button>
+        <button class="nav-item" data-tab="lessons"><span>▤</span> Lessons</button>
+        <button class="nav-item" data-tab="vocabulary"><span>◇</span> Vocabulary</button>
+        <button class="nav-item" data-tab="progress"><span>▥</span> Progress</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="streak-card"><div class="streak-icon">✦</div><div><b id="streakCount">1 day streak</b><small>Keep your momentum</small></div></div>
+        <div class="profile"><div class="avatar">U</div><div><b>Russian learner</b><small>Advanced · C1</small></div><span class="online-dot"></span></div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="mobile-brand" id="mobileMenu">☰ <b>LINGUA AI</b></button>
+        <div class="breadcrumb">Workspace <span>/</span> <b id="crumb">AI Tutor</b></div>
+        <div class="top-actions"><span class="level-pill"><i></i> C1 ADVANCED</span><button class="icon-btn" id="installBtn" hidden title="Install app">↓</button><button class="avatar small">U</button></div>
+      </header>
+
+      <section class="view active" id="view-tutor">
+        <div class="welcome-row">
+          <div><div class="eyebrow"><span class="spark">✦</span> YOUR PERSONAL LANGUAGE COACH</div><h1>Speak Russian<br><em>with confidence.</em></h1><p class="muted">A smarter way to move from advanced Russian to effortless fluency.</p></div>
+          <div class="daily-ring"><div class="ring"><div><b>30</b><small>MIN / DAY</small></div></div><span>YOUR DAILY FOCUS</span></div>
+        </div>
+        <div class="stats-grid">
+          <div class="stat-card"><span class="stat-icon purple">✳</span><small>YOUR LEVEL</small><b>C1 <span class="muted-inline">Advanced</span></b><div class="mini-line"><i style="width:78%"></i></div></div>
+          <div class="stat-card"><span class="stat-icon blue">◷</span><small>DAILY GOAL</small><b>30 <span class="muted-inline">minutes</span></b><div class="mini-line"><i style="width:48%"></i></div></div>
+          <div class="stat-card"><span class="stat-icon gold">✧</span><small>LEARNING STREAK</small><b id="streakStat">1 <span class="muted-inline">day</span></b><div class="mini-line"><i style="width:35%"></i></div></div>
+        </div>
+
+        <div class="content-grid">
+          <section class="chat-panel panel">
+            <div class="panel-head"><div class="coach"><div class="coach-avatar">✳</div><div><b>Alexander</b><small><span class="online-dot"></span> AI Russian coach · Ready to teach</small></div></div><span class="secure-tag">● PERSONAL SESSION</span></div>
+            <div class="chat-meta"><span>LESSON 01</span><span>·</span><span id="modeLabel">FREE CONVERSATION</span><span class="meta-spacer"></span><button class="text-btn" id="clearChat">Reset chat ↺</button></div>
+            <div class="messages" id="messages" aria-live="polite">
+              <div class="message assistant"><div class="msg-avatar">✳</div><div class="bubble-wrap"><div class="sender">ALEXANDER <time>YOUR AI TUTOR</time></div><div class="bubble">Здравствуйте! Рад видеть вас на занятии. Сегодня мы будем работать над естественностью речи, точностью формулировок и богатством словарного запаса.<br><br><span class="uz-note">Ўзбекча: Мен сизнинг рус тили бўйича шахсий устозингизман. Жавобларингизни таҳлил қилиб, хатоларни ўзбек тилида тушунтираман.</span><br><br>Для начала расскажите: какой навык русского языка вы хотели бы улучшить в первую очередь и почему?</div></div></div>
+            </div>
+            <div class="typing" id="typing" hidden><span></span><span></span><span></span> Alexander is thinking…</div>
+            <div class="composer-tools"><label class="select-wrap"><span>MODE</span><select id="mode"><option value="conversation">Free conversation</option><option value="debate">Debate & argumentation</option><option value="grammar">Advanced grammar</option><option value="business">Business Russian</option><option value="pronunciation">Pronunciation coaching</option></select></label><label class="select-wrap"><span>TOPIC</span><select id="topic"><option>Daily life</option><option>Society & culture</option><option>Business & career</option><option>Technology & future</option><option>Travel</option><option>Free topic</option></select></label><button class="voice-btn" id="voiceBtn" title="Dictate your message">🎙 <span>Voice input</span></button></div>
+            <form class="composer" id="chatForm"><textarea id="messageInput" rows="1" placeholder="Write in Russian… Александр вас внимательно слушает." required></textarea><button class="send-btn" type="submit" aria-label="Send message">↑</button></form>
+            <div class="composer-foot"><span>↵ Send · Shift + ↵ New line</span><span>Explanations in Uzbek · Practice in Russian</span></div>
+          </section>
+
+          <aside class="right-column">
+            <section class="panel focus-panel"><div class="section-kicker">TODAY'S FOCUS <span>✦</span></div><h3>Think deeper.<br><em>Speak naturally.</em></h3><p>Build the precision and flexibility of a native-level speaker.</p><div class="focus-tags"><span>C1 → C2</span><span>Speaking</span><span>Fluency</span></div><button class="outline-btn" data-action="challenge">Start a speaking challenge <b>↗</b></button></section>
+            <section class="panel phrase-panel"><div class="panel-title"><div><small>PHRASE OF THE DAY</small><h3>Sound more natural.</h3></div><span class="phrase-symbol">“ ”</span></div><div class="phrase" id="phraseRu">«Я бы не стал делать поспешных выводов.»</div><p id="phraseUz">Мен шошилинч хулоса чиқармаган бўлардим.</p><button class="text-btn" id="nextPhrase">Next expression ↗</button></section>
+            <section class="panel coach-tip"><span class="tip-icon">✧</span><div><b>Coach's tip</b><p>Don't translate word for word. Learn phrases as complete thought patterns.</p></div></section>
+          </aside>
+        </div>
+      </section>
+
+      <section class="view" id="view-lessons">
+        <div class="page-heading"><div class="eyebrow">YOUR PERSONAL CURRICULUM</div><h1>Learn with <em>intention.</em></h1><p class="muted">Advanced pathway designed to take your Russian towards C2.</p></div>
+        <div class="lesson-grid" id="lessonGrid"></div>
+      </section>
+      <section class="view" id="view-vocabulary">
+        <div class="page-heading"><div class="eyebrow">YOUR PERSONAL WORD BANK</div><h1>Words that <em>stay with you.</em></h1><p class="muted">Save expressions from your lessons and revisit them whenever you like.</p></div>
+        <div class="vocab-card panel"><div class="vocab-top"><span>EXPRESSION OF THE DAY</span><span class="level-pill">C1—C2</span></div><h2 id="vocabRu">Тем не менее, я придерживаюсь своей точки зрения.</h2><p id="vocabUz">Шунга қарамай, мен ўз нуқтаи назаримда қоламан.</p><button class="primary-btn" id="saveWord">＋ Save to my words</button></div>
+        <div class="panel saved-panel"><div class="panel-title"><h3>Saved expressions</h3><span id="savedCount">0 WORDS</span></div><div id="savedWords" class="saved-list"><p class="empty-state">Your saved expressions will appear here.</p></div></div>
+      </section>
+      <section class="view" id="view-progress">
+        <div class="page-heading"><div class="eyebrow">YOUR LEARNING JOURNEY</div><h1>Progress, not <em>perfection.</em></h1><p class="muted">A simple overview of your practice on this device.</p></div>
+        <div class="progress-grid"><div class="panel progress-big"><small>TOTAL STUDY SESSIONS</small><b id="sessionsCount">0</b><p>Every conversation is a step forward.</p></div><div class="panel progress-big"><small>MESSAGES PRACTISED</small><b id="messagesCount">0</b><p>Russian practice messages sent.</p></div><div class="panel progress-big"><small>SAVED EXPRESSIONS</small><b id="progressWords">0</b><p>Useful phrases in your word bank.</p></div></div>
+        <div class="panel skills-panel"><h3>Your fluency toolkit</h3><p class="muted">Skill estimates are not official CEFR assessments. Use the AI tutor for feedback.</p><div class="skill-row"><span>Speaking</span><div class="skill-track"><i style="width:72%"></i></div><b>C1</b></div><div class="skill-row"><span>Grammar</span><div class="skill-track"><i style="width:80%"></i></div><b>C1</b></div><div class="skill-row"><span>Vocabulary</span><div class="skill-track"><i style="width:75%"></i></div><b>C1</b></div><div class="skill-row"><span>Listening</span><div class="skill-track"><i style="width:62%"></i></div><b>—</b></div></div>
+      </section>
+      <footer>LINGUA AI <span>·</span> Built for curious minds and confident voices.</footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="/app.js" defer></script>
+</body>
+</html>

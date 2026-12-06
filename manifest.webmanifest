@@ -1,0 +1,12 @@
+{
+  "name": "LINGUA AI — Russian Fluency Studio",
+  "short_name": "LINGUA AI",
+  "description": "Your personal AI Russian tutor with Uzbek explanations.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0d1120",
+  "theme_color": "#101426",
+  "icons": [
+    {"src":"/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}
+  ]
+}
